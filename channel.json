@@ -90,5 +90,24 @@
   "intro": false,
   "outro": false,
   "kenburns": true,
-  "music_trim_db": -4
+  "music_trim_db": -4,
+  "gfx": {
+    "on": false,
+    "family": "paper",
+    "font": "archivo",
+    "side": "left",
+    "motion": "snap",
+    "skew": 0,
+    "radius": 6,
+    "margin": 90,
+    "lift": 64,
+    "stat_flip": false,
+    "every": 25,
+    "kinds": [
+      "title",
+      "player",
+      "stat",
+      "punch"
+    ]
+  }
 }
